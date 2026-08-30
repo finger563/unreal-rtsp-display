@@ -1,3 +1,5 @@
+
+
 # unreal-rtsp-display
 Example code for receiving video streams over RTSP using Unreal Engine FSockets
 and displaying them in real time.
@@ -25,7 +27,7 @@ This example contains a few components:
    listeners.
 2. The `RtpPacket`, `RtpJpegPacket`, `JpegHeader`, and `JpegFrame` classes which
    handle the parsing of the media data (as RTP over UDP from the server to the
-   client) and reassembling of multiple networks packets into a single jpeg
+   client) and reassembling of multiple network packets into a single jpeg
    frame.
 3. The `MyRunnable` class: used by the RtspClientComponent when it connects to a
    server it spawns two runnables (Unreal Engine threads) for receiving data
@@ -115,4 +117,3 @@ android, you can (on macos) install it via:
 ``` sh
 brew install --cask adoptopenjdk8
 ```
-
